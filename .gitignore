@@ -1,0 +1,4 @@
+.venv
+auth_api/.env
+main.py
+.idea
